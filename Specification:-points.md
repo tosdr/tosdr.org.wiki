@@ -12,7 +12,7 @@ _For instance: The point about the ToS clause that says they can change at any t
 
 ## discussion
 
-This must be a link to locate the place where people can see the discussion that let to the creation of the data point, and where ideally people could simply participate and give their opinion.
+This must be a link to locate the place where people can see the discussion that led to the creation of the data point, and where ideally people could simply participate and give their opinion.
 
 _For instance: "https://groups.google.com/d/topic/tosdr/CYxkhPROM0U/discussion". Note that "CYxkhPROM0U" will be used for the id (see #id)_
 
