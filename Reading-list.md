@@ -1,5 +1,5 @@
 # Wikipedia terms
-* http://blog.wikimedia.org/2011/12/31/terms-of-use/
+* http://diff.wikimedia.org/2011/12/31/terms-of-use/
 * http://wikimediafoundation.org/wiki/Terms_of_use#7._Licensing_of_Content
 * http://wikimediafoundation.org/wiki/Privacy_policy
 
